@@ -1,3 +1,3 @@
-**Authors:** Jusen Huang
+**Authors:** Junsen Huang
 
 # Creating and Assigning Chores
