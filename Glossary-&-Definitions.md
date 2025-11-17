@@ -8,5 +8,5 @@
 * complete their assigned tasks.
 
 Lab 2
-* • Push Notification: Alerts sent from the application to notify users of upcoming tasks,
+* Push Notification: Alerts sent from the application to notify users of upcoming tasks,
 * reminders, or updates.
