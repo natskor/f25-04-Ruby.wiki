@@ -1,3 +1,3 @@
-**Authors:** Junsen Huang,
+**Authors:**
 
 # Create new page
