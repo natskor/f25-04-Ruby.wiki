@@ -1,4 +1,4 @@
-# **Authors:** Junsen Huang,
+**Authors:** Junsen Huang,
 
 # Editing Glossary & Definitions
 
