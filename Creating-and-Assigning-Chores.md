@@ -1,3 +1,3 @@
 **Authors:** Jusen Huang
 
-# Editing Create new page
+# Creating and Assigning Chores
