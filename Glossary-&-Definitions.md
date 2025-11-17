@@ -1,5 +1,6 @@
-**Authors:** Junsen Huang,
+# **Authors:** Junsen Huang,
 
+# Editing Glossary & Definitions
 
 * Experience Points (XP): Points awarded as a progression indicator.
 
