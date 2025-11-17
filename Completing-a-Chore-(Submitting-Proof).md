@@ -1,3 +1,3 @@
-**Authors:** Jusen Huang
+**Authors:** Junsen Huang
 
 # Completing a Chore (Submitting Proof)
