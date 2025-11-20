@@ -25,4 +25,4 @@
 - [[Leveling Up]]
 
 ## Calendar
-- [[Family Calendar Navigation]]
+- [[Navigating the Family Calendar]]
