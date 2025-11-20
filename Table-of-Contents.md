@@ -17,8 +17,7 @@
 - [[Validating or Rejecting Chore Submissions]]
 
 ## Reward Management
-- [[Creating a Reward]]
-- [[Redeeming a Reward]]
+- [[Creating and Redeeming Individual Rewards]]
 - [[Creating and Unlocking Collaborative Family Rewards]]
 
 ## XP, Levels, and Progress
