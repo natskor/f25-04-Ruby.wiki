@@ -28,7 +28,7 @@ Before submitting, users should review what is expected of them.
 
 - **Quest Details:** A large header confirming the page you are on.
 - **Task Type:** Indicates if this is an Individual or Family task.
-- **XP Reward:** Shows the exact amount of XP to be earned (e.g., "+50") in green text.
+- **XP Reward:** Shows the exact amount of XP to be earned (e.g., "+50") in text.
 - **Description & Due Date:** Full instructions and the deadline are centered at the bottom of the card.
 
 # 2. Submitting Photo Proof
