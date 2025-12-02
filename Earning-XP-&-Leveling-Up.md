@@ -8,4 +8,18 @@ chores. Progress and assigned chores will be more accessible for caregivers to t
 
 This wiki page will show where to find the user's available XP, the amount of XP needed to level up, and how to earn XP.
 
-# 1. Navigating to the available XP
+# 1. Navigating to the XP
+This section explains how users may find their total available XP and their XP goal.
+### Steps
+1. Navigate to the **Home** tab in the bottom application bar
+2. At the top of the Home page, there will be an XP progress bar
+3. On top of the progress bar, there will be two numbers:
+   - The number on the left is the amount of available XP for the user to use as currency or save to level up
+   - The number on the right is the XP goal, where the user must accumulate that amount of XP to level up
+# 2. Navigating to View Current Level
+This section explains how to find the user's current level. 
+1. Navigate to the **Home** tab in the bottom application bar
+2. Click on the XP progress bar at the top of the Home page
+3. The user will be directed to the **XP Progress Page**, where it will display the user's current level and XP progress breakdown.
+# 3. Earning XP
+To earn XP, the user must complete an assigned chore. To learn how to complete a chore, read the [[Completing a Chore (Submitting Proof)]] wiki page.
