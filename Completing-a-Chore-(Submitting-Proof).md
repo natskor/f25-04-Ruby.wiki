@@ -41,5 +41,5 @@ If a task requires proof, the user must upload an image to complete the Quest.
 2. Click the icon to open your device's file picker or camera.
 3. Select the image that proves the task is done.
    - The app will display a confirmation message: "Uploaded: [File Name]".
-4. Once an image is uploaded, a green **Submit Proof** button will appear.
+4. Once an image is uploaded, a **Submit Proof** button will appear.
 5. Click **Submit Proof**. The app will process the completion and return you to the dashboard.
