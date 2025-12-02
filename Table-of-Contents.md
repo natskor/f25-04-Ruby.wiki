@@ -21,8 +21,8 @@
 - [[Creating and Unlocking Collaborative Family Rewards]]
 
 ## XP, Levels, and Progress
-- [[Earning XP]]
-- [[Leveling Up]]
+- [[Earning XP & Leveling Up]]
+
 
 ## Calendar
 - [[Navigating the Family Calendar]]
