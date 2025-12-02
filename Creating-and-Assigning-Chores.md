@@ -2,12 +2,13 @@
 
 # Creating and Assigning Chores
 
-This guide explains how to create new chores (Quests) and assign them to family members using the Chore Creation interface.
+This guide explains how to create new chores and assign them to family members using the Chore Creation interface.
 
-***Accessing the Creation Page***
+## Accessing the Creation Page
 Navigate to the Create New Task page via the application navigation bar.
 
 Creation Steps
+
 Chore Name: Enter a concise title for the task in the "Chore Name" field.
 
 Description: Provide detailed instructions for the task in the "Description" text box. This field supports multi-line input.
