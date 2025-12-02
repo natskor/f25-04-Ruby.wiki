@@ -14,6 +14,10 @@ Caregivers play an essential role in maintaining fairness and consistency across
 # Steps
 
 1. Navigate to the Themed Dashboard after logging in as a caregiver.
-2. Scroll to the section labeled ~ Verification ~.
-3. The caregiver is shown an IMAGE of what been submitted by the child.
+2. Scroll down to the section labeled ~ Verification ~.
+3. The caregiver is shown an IMAGE of what has been submitted by the child.
 4. The caregiver has to analyze the IMAGE and decide whether to approve or reject the chore.
+    - At this point the caregiver has two choices and that's to "approve" or "reject" the chore.
+    - Approve: The caregiver can decide to "approve" the chore and leave a message which will award the child with XP accordingly for the completion.
+    - Reject: The caregiver can decide to "reject" the chore and leave some construtive critism as to why the chore was not done correctly which will NOT award any XP.    
+5. After approving or rejecting the chores, the caregivers will be directed back to the Themed Dashboard.
