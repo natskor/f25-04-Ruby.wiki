@@ -20,10 +20,18 @@ This section explains how users may find their total available XP and their XP g
 This section explains how to find the user's current level. 
 ### Steps
 1. Navigate to the **Home** tab in the bottom application bar
-2. Click on the XP progress bar at the top of the Home page
+2. **Click** on the **XP progress bar** at the top of the Home page
 3. The user will be directed to the **XP Progress Page**, where it will display the user's current level and XP progress breakdown.
 # 3. Earning XP
+This section explains how to earn XP. 
+
 To earn XP, the user must complete an assigned chore. 
-To learn how to complete an assigned chore, read the [[Completing a Chore (Submitting Proof)]] wiki page.
+
+
+Learn how to complete an assigned chore at the [[Completing a Chore (Submitting Proof)]] wiki page.
 # 4. Leveling up
-To level up, the user must earn XP and save their XP until they have reached the current XP goal. Once their current XP goal has been reached, the user will start back with zero XP and have a new XP goal. When a user levels up, they will have more available rewards they may choose to spend their XP on.
+This section explains how to level up.
+To level up, the user must:
+- earn and save their XP until they have reached the current XP goal 
+- Once their current XP goal has been reached, the user will restart with zero XP and have a new XP goal
+When a user levels up, they will have more available rewards they may choose to spend their XP on.
