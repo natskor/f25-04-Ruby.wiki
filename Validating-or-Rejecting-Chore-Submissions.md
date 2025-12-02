@@ -13,3 +13,7 @@ Caregivers play an essential role in maintaining fairness and consistency across
 
 # Steps
 
+1. Navigate to the Themed Dashboard after logging in as a caregiver.
+2. Scroll to the section labeled ~ Verification ~.
+3. The caregiver is shown an IMAGE of what been submitted by the child.
+4. The caregiver has to analyze the IMAGE and decide whether to approve or reject the chore.
