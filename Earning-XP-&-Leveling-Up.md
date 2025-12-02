@@ -31,6 +31,7 @@ To earn XP, the user must complete an assigned chore.
 Learn how to complete an assigned chore at the [[Completing a Chore (Submitting Proof)]] wiki page.
 # 4. Leveling up
 This section explains how to level up.
+
 To level up, the user must:
 - earn and save their XP until they have reached the current XP goal 
 - Once their current XP goal has been reached, the user will restart with zero XP and have a new XP goal
