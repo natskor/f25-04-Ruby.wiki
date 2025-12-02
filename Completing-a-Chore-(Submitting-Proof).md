@@ -1,30 +1,45 @@
 **Authors:** Junsen Huang
 
 # Completing a Chore (Submitting Proof)
-This guide outlines the process for a user to view their assigned tasks and submit photo proof of completion.
+Completing a chore in QuestNest is an interactive process where users view their assigned Quests and submit evidence of their work.  
+This feature ensures accountability and allows users to claim their XP rewards immediately upon verification.
 
-## Viewing Task Details
+This wiki page explains how to find assigned tasks and submit photo proof for completion.
+
+## Viewing Assigned Quests
+
+Users can track their current responsibilities directly from their dashboard.
+
+### **Steps:**
+
 1. Navigate to the **Themed Dashboard**.
+2. Scroll to the section labeled **~ Adventure Awaits ~**.
+3. Browse the list of assigned task cards. Each card displays:
+   - The Task Title
+   - Due Date
+   - Potential Reward Points (+XP)
+4. Click on a specific task card to open the **Quest Details** page.
 
-2. Locate your assigned tasks under the "Adventure Awaits" section. Tasks display their Title, Due Date, and Reward Points.
+# 1. Reviewing Quest Details
 
-3. Click on a specific task card to open the Quest Details page.
+Before submitting, users should review what is expected of them.
 
-## Submitting Proof
-Once you have finished the physical task, follow these steps to mark it as complete in the app:
+### **The Quest Details Page Displays:**
 
-1. **Review Details:** On the Quest Details page, verify the task description and reward points.
+- **Quest Details:** A large header confirming the page you are on.
+- **Task Type:** Indicates if this is an Individual or Family task.
+- **XP Reward:** Shows the exact amount of XP to be earned (e.g., "+50") in green text.
+- **Description & Due Date:** Full instructions and the deadline are centered at the bottom of the card.
 
-2. **Upload Image:**
+# 2. Submitting Photo Proof
 
-* Click the Camera Icon located at the bottom of the screen.
+If a task requires proof, the user must upload an image to complete the Quest.
 
-* Select the photo evidence from your device's file picker.
+### **Steps:**
 
-* A notification will appear confirming "Uploaded: [Filename]".
-
-3. **Finalize Submission:**
-
-* After the image is selected, a green Submit Proof button will appear.
-
-* Click Submit Proof to finalize the quest and return to the dashboard.
+1. Locate the **Camera Icon** button at the bottom of the Quest Details screen.
+2. Click the icon to open your device's file picker or camera.
+3. Select the image that proves the task is done.
+   - The app will display a confirmation message: "Uploaded: [File Name]".
+4. Once an image is uploaded, a green **Submit Proof** button will appear.
+5. Click **Submit Proof**. The app will process the completion and return you to the dashboard.
