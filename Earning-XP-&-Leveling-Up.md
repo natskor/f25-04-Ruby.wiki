@@ -6,7 +6,7 @@ the amount of XP needed to level up, and the current level. As the child levels 
 to new rewards. XP is awarded once a completed chore is verified to motivate users to complete their assigned
 chores. Progress and assigned chores will be more accessible for caregivers to track.
 
-This wiki page will show where to find the user's available XP, the XP goal needed to level up, and how to earn XP.
+This wiki page will show where to find the user's available XP, the XP goal needed to level up, how to earn XP and how to Level Up.
 
 # 1. Navigating to the XP
 This section explains how users may find their total available XP and their XP goal.
@@ -23,4 +23,7 @@ This section explains how to find the user's current level.
 2. Click on the XP progress bar at the top of the Home page
 3. The user will be directed to the **XP Progress Page**, where it will display the user's current level and XP progress breakdown.
 # 3. Earning XP
-To earn XP, the user must complete an assigned chore. To learn how to complete a chore, read the [[Completing a Chore (Submitting Proof)]] wiki page.
+To earn XP, the user must complete an assigned chore. 
+To learn how to complete an assigned chore, read the [[Completing a Chore (Submitting Proof)]] wiki page.
+# 4. Leveling up
+To level up, the user must earn XP and save their XP until they have reached the current XP goal. Once their current XP goal has been reached, the user will start back with zero XP and have a new XP goal. When a user levels up, they will have more available rewards they may choose to spend their XP on.
