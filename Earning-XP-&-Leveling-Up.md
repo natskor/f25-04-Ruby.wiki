@@ -18,6 +18,7 @@ This section explains how users may find their total available XP and their XP g
    - The number on the **right** is the **XP goal**, where the user must accumulate that amount of XP to level up
 # 2. Navigating to Current Level
 This section explains how to find the user's current level. 
+### Steps
 1. Navigate to the **Home** tab in the bottom application bar
 2. Click on the XP progress bar at the top of the Home page
 3. The user will be directed to the **XP Progress Page**, where it will display the user's current level and XP progress breakdown.
