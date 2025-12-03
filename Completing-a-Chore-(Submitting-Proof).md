@@ -45,7 +45,5 @@ If a task requires proof, the user must upload an image to complete the Quest.
 4. Once an image is uploaded, a **Submit Proof** button will appear.
 5. Click **Submit Proof**. The app will process the completion and return you to the dashboard.
 
-# 3. Verification
-After verification, users could receive points.
-
+# 3. 
 <img width="416" height="260" alt="image1" src="https://github.com/user-attachments/assets/4ea971ae-4674-4f90-ab4b-8d94fde38c40" />
