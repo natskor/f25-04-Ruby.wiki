@@ -48,8 +48,8 @@ This section explains how to find the family's Collaborative Family Reward Progr
 
 *Figure 3*
 
-# 4. Earning Individual & Family Collaborative XP
-This section explains how to earn XP towards Individual Progress & Family Collaborative Reward Progress.
+# 4. Earning Individual & Collaborative Family Reward XP
+This section explains how to earn XP towards Individual Progress & Collaborative Family Reward Progress.
 ## Earning XP
 To earn XP, the user must complete an assigned chore. 
 
