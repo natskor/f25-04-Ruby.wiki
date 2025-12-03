@@ -39,3 +39,5 @@ Caregivers fill out a form to define the specific requirements of the chore.
    - **Family Task:** For contributions to shared household goals.
 7. **Proof Requirement:** If you want the user to submit a photo upon completion, toggle the "Require Photo Proof" switch to ON.
 8. **Submit:** Click the **Submit** button. A message saying "Submitted Successfully!" will appear, and you will be returned to the dashboard.
+<img width="865" height="1186" alt="image2" src="https://github.com/user-attachments/assets/ff4bfef0-40f4-46b0-8741-f36634043a2c" />
+
