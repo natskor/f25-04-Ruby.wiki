@@ -14,7 +14,7 @@ These rewards encourage cooperation by requiring each family member to complete 
 
 Learn more about Creating and Unlocking Collaborative Family Rewards in the [[Creating and Unlocking Collaborative Family Rewards]] wiki page.
 
-# 1. Navigating to the XP
+# 1. Navigating to the Individual XP
 This section explains how users may find their total available XP and their XP goal.
 ### Steps
 1. Navigate to the **Home** tab in the bottom application bar
@@ -38,7 +38,7 @@ This section explains how to find the user's current level.
 
 *Figure 2*
 
-# 3. Navigating to the Collaborative Family Reward Progress
+# 3. Navigating to the Collaborative Family Reward XP
 This section explains how to find the family's Collaborative Family Reward Progress
 ### Steps
 1. Navigate to the **Home** tab in the bottom application bar
