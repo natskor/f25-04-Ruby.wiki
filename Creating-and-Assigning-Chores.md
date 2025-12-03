@@ -29,7 +29,7 @@ Caregivers fill out a form to define the specific requirements of the chore.
 
 ### **Steps:**
 
-1. **Chore Name:** Enter a short, descriptive title for the task (e.g., "Walk the Dog") in the "Chore Name" field.
+1. **Chore Name:** Enter a short, descriptive title for the task (e.g., "Clean Room") in the "Chore Name" field.
 2. **Description:** Provide detailed instructions in the "Description" box. This supports multiple lines of text to ensure the requirements are clear.
 3. **Reward Points:** Enter the amount of XP the user will receive upon completion in the "Reward Points (XP)" field. This must be a number.
 4. **Assignee:** Select the family member responsible for this task from the "Assign to" dropdown menu.
