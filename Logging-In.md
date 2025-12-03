@@ -15,11 +15,11 @@ Caregivers must sign in using their registered account credentials.
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/b90b4064-9d58-4cbb-a7d2-6c63a322b62c" />
 
 3. Enter your **Email** and **Password** into the fields provided.
-<img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/65da8248-8828-4419-90f2-24c5e6b32216" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/65da8248-8828-4419-90f2-24c5e6b32216" />
 
 4. Select the **Login** button.
 5. If the credentials are valid, the system will redirect you to the Dashboard where you can select a child profile to continue.  
-<img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/616a7ef6-01cf-417d-8ba3-64112ac5d2ea" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/616a7ef6-01cf-417d-8ba3-64112ac5d2ea" />
 
 ### Troubleshooting
 
