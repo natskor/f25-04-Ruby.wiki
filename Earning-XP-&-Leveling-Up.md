@@ -43,7 +43,9 @@ This section explains how to find the family's Collaborative Family Reward Progr
 ### Steps
 1. Navigate to the **Home** tab in the bottom application bar
 2. Scroll to the section labeled *~ Family Reward ~*. There will be another progress bar similar to the Individual Progress bar (shown in Figure 3).
+
 <img width="447" height="230" alt="image" src="https://github.com/user-attachments/assets/3ea32008-6693-4ff1-95ed-7dfe9e239a3e" />
+
 *Figure 3*
 
 # 4. Earning Individual & Family Collaborative XP
