@@ -1,12 +1,18 @@
 **Author:** Natalie Avila
 
 # Earning XP & Leveling Up
-Experience Points (XP) are a numeric point system used to track a user’s progress and as currency to redeem rewards. A child’s progress is determined and tracked by the total amount of XP earned,
+Experience Points (XP) are a numeric point system used to track a user’s progress and as currency to redeem rewards. A user's progress is determined and tracked by the total amount of XP earned,
 the amount of XP needed to level up, and the current level. As the child levels up, they will have access
 to new rewards. XP is awarded once a completed chore is verified to motivate users to complete their assigned
 chores. Progress and assigned chores will be more accessible for caregivers to track.
 
-This wiki page will show where to find the user's available XP, the XP goal needed to level up, how to earn XP and how to Level Up.
+This wiki page will show where to find the user's available XP, the XP goal needed to level up, Collaborative Family Reward Progress, how to earn XP, and how to Level Up.
+
+## What is a Collaborative Family Reward?
+A Collaborative Family Reward allows all members of a household to work together toward a shared goal.
+These rewards encourage cooperation by requiring each family member to complete assigned family tasks that contribute XP toward a shared progress bar.
+
+Learn more about Creating and Unlocking Collaborative Family Rewards in the [[Creating and Unlocking Collaborative Family Rewards]] wiki page.
 
 # 1. Navigating to the XP
 This section explains how users may find their total available XP and their XP goal.
@@ -43,12 +49,6 @@ Learn how to complete an assigned chore at the [[Completing a Chore (Submitting 
 When a Caregiver creates a chore, they have the option to make the chore's XP contribute to either the Individual Progress or the Collaborative Reward Progress.
 
 Learn more about creating and assigning a chore in the [[Creating and Assigning Chores]] wiki page.
-
-## What is a Collaborative Family Reward?
-A Collaborative Family Reward allows all members of a household to work together toward a shared goal.
-These rewards encourage cooperation by requiring each family member to complete assigned family tasks that contribute XP toward a shared progress bar.
-
-Learn more about Creating and Unlocking Collaborative Family Rewards in the [[Creating and Unlocking Collaborative Family Rewards]] wiki page.
 
 # 4. Leveling up
 To level up, the user must:
