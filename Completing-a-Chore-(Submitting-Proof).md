@@ -19,6 +19,7 @@ Users can track their current responsibilities directly from their dashboard.
    - Due Date
    - Potential Reward Points (+XP)
 4. Click on a specific task card to open the **Quest Details** page.
+<img width="416" height="260" alt="image1" src="https://github.com/user-attachments/assets/4ea971ae-4674-4f90-ab4b-8d94fde38c40" />
 
 # 1. Reviewing Quest Details
 
@@ -44,6 +45,3 @@ If a task requires proof, the user must upload an image to complete the Quest.
    - The app will display a confirmation message: "Uploaded: [File Name]".
 4. Once an image is uploaded, a **Submit Proof** button will appear.
 5. Click **Submit Proof**. The app will process the completion and return you to the dashboard.
-
-# 3. 
-<img width="416" height="260" alt="image1" src="https://github.com/user-attachments/assets/4ea971ae-4674-4f90-ab4b-8d94fde38c40" />
