@@ -12,7 +12,7 @@ Caregivers must sign in using their registered account credentials.
 
 1. Open the QuestNest application.
 2. On the Welcome screen, select the **Login** option.  
-<img width="450" height="525" alt="image" src="https://github.com/user-attachments/assets/b90b4064-9d58-4cbb-a7d2-6c63a322b62c" />
+<img width="350" height="525" alt="image" src="https://github.com/user-attachments/assets/b90b4064-9d58-4cbb-a7d2-6c63a322b62c" />
 
 3. Enter your **Email** and **Password** into the fields provided.
 <img width="250" height="300" alt="image" src="https://github.com/user-attachments/assets/65da8248-8828-4419-90f2-24c5e6b32216" />
