@@ -22,17 +22,27 @@ Caregivers create collaborative rewards from the reward creation section of the 
 ### **Steps:**
 
 1. Navigate to the **Rewards Store** tab in the bottom application bar.
-2. Select **Create New Reward**.
+<img width="239" height="93" alt="image" src="https://github.com/user-attachments/assets/6da2b282-6778-480c-b082-b077971430ef" />
+
+2. Select **+ Add Reward**.
+<img width="298" height="87" alt="Screenshot 2025-12-02 194725" src="https://github.com/user-attachments/assets/0b14c695-7b51-4361-9e4d-2e1c7eb7ae28" />
+
 3. Enter:
-   - Reward name (e.g., “Family Movie Night”)
-   - Description (e.g., "Special movie night for the whole family, with popcorn, soda, and candy!")
+   - Reward name/reward id (e.g., “Family Movie Night”) 
+   - Description/Title (e.g., "Special movie night for the whole family, with popcorn, soda, and candy!")
    - Total XP required to unlock the reward (e.g., "50000")
    - Select "Family" from the `Type` dropdown menu.
    - **Note:** Image uploads and Level unlock cap not required.
 
+<img width="836" height="1226" alt="Screenshot 2025-12-02 194759" src="https://github.com/user-attachments/assets/0da5c838-12c8-4ca2-94ad-e55d3f77fa6c" />
+
 4. Submit the created reward to save.
 
-The new collaborative reward will appear in the Collaborative Family Reward page with an empty progress bar.
+The new collaborative reward will appear in the Collaborative Family Reward page and the dashboard with an empty progress bar.
+
+<img width="497" height="268" alt="image" src="https://github.com/user-attachments/assets/dc5ecae6-26ec-4450-b6a0-5397136e3b14" />
+
+<img width="832" height="1226" alt="Screenshot 2025-12-02 194819" src="https://github.com/user-attachments/assets/bbdc8ec2-685d-4a8a-8358-3dac22d0231a" />
 
 # 2. Assigning Family Tasks that Contribute XP
 
@@ -42,12 +52,15 @@ Collaborative rewards depend on users completing *family tasks*.
 
 1. Navigate to the **Dashboard** and select the **Create a Chore** icon in the top right of the page.
 2. Enter:
-   - Title of Chore
+   - Name of Chore
    - Description of Chore
    - XP award amount
    - Assignee
-   - Select "Family" from the `Type` dropdown menu 
+   - Select "Family Task" from the `Task Type` dropdown menu
+   - Due Date (YYYY/MM/DD)
  3. Submit the created family chore.
+
+<img width="779" height="1005" alt="image" src="https://github.com/user-attachments/assets/d3c0bf75-8b89-4564-96e8-162f81d3e95e" />
 
 When a family member completes a family task and it is approved by the caregiver, the XP is added to the shared collaborative reward progress pool.
 
