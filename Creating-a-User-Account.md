@@ -7,6 +7,7 @@ Creating a User Account for Questnest allows both caregivers and children the ab
 
 ### Steps
 1. On the Welcome screen, select the create an account option.  
+<img width="269" height="47" alt="image" src="https://github.com/user-attachments/assets/756b4a89-3bc2-4e7e-b88b-a949b29f9373" />
 
 2. Provide a Username, Email, Password, and confirm the password just provided 
 <img width="566" height="952" alt="image" src="https://github.com/user-attachments/assets/89bba644-7721-4484-9865-6a654ed73c33" />
