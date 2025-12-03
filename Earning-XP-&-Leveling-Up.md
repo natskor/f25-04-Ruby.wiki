@@ -33,7 +33,9 @@ This section explains how to find the user's current level.
 *Figure 2*
 
 # 3. Earning XP
-To earn XP, the user must complete an assigned chore. 
+This section explains how to earn XP towards Individual Progress & Family Collaborative Reward Progress.
+## Individual XP
+To earn individual XP, the user must complete an assigned chore. 
 
 Learn how to complete an assigned chore at the [[Completing a Chore (Submitting Proof)]] wiki page.
 # 4. Leveling up
