@@ -47,3 +47,4 @@ If a task requires proof, the user must upload an image to complete the Quest.
 
 # 3. Verification
 After verification, users could receive points.
+<img width="416" height="260" alt="image1" src="https://github.com/user-attachments/assets/4ea971ae-4674-4f90-ab4b-8d94fde38c40" />
