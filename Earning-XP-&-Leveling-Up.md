@@ -26,7 +26,12 @@ This section explains how to find the user's current level.
 ### Steps
 1. Navigate to the **Home** tab in the bottom application bar
 2. **Click** on the **XP progress bar** at the top of the Home page (shown in Figure 1)
-3. The user will be directed to the **XP Progress Page**, where it will display the user's current level and XP progress breakdown.
+3. The user will be directed to the **XP Progress Page** (shown in Figure 2), where it will display the user's current level and XP progress breakdown.
+
+<img width="685" height="1107" alt="image" src="https://github.com/user-attachments/assets/4a1210ce-d3ed-4d6d-84d3-48ba790e962e" />
+
+*Figure 2*
+
 # 3. Earning XP
 To earn XP, the user must complete an assigned chore. 
 
