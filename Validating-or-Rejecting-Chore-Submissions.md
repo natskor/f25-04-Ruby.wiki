@@ -17,6 +17,7 @@ Caregivers play an essential role in maintaining fairness and consistency across
 2. Scroll down to the section labeled ~ Verification ~.
 3. The caregiver is shown an IMAGE of what has been submitted by the child.
 <img width="692" height="404" alt="Screenshot 2025-12-02 202734" src="https://github.com/user-attachments/assets/ca3222c3-58ab-418f-a18b-455a62138f48" />
+
 4. The caregiver has to analyze the IMAGE and decide whether to approve or reject the chore.
 <img width="515" height="640" alt="image" src="https://github.com/user-attachments/assets/3016bfe5-d776-4f3e-9622-c8fd081d8b5c" />
     - At this point the caregiver has two choices and that's to "Approve" or "Reject" the chore.
