@@ -32,12 +32,24 @@ This section explains how to find the user's current level.
 
 *Figure 2*
 
-# 3. Earning XP
+# 3. Earning Individual & Family Collaborative XP
 This section explains how to earn XP towards Individual Progress & Family Collaborative Reward Progress.
-## Individual XP
-To earn individual XP, the user must complete an assigned chore. 
+## Earning XP
+To earn XP, the user must complete an assigned chore. 
 
 Learn how to complete an assigned chore at the [[Completing a Chore (Submitting Proof)]] wiki page.
+
+## What Chore will contribute to which XP progress?
+When a Caregiver creates a chore, they have the option to make the chore's XP contribute to either the Individual Progress or the Collaborative Reward Progress.
+
+Learn more about creating and assigning a chore in the [[Creating and Assigning Chores]] wiki page.
+
+## What is a Collaborative Family Reward?
+A Collaborative Family Reward allows all members of a household to work together toward a shared goal.
+These rewards encourage cooperation by requiring each family member to complete assigned family tasks that contribute XP toward a shared progress bar.
+
+Learn more about Creating and Unlocking Collaborative Family Rewards in the [[Creating and Unlocking Collaborative Family Rewards]] wiki page.
+
 # 4. Leveling up
 To level up, the user must:
 - earn and save their XP until they have reached the current XP goal 
