@@ -3,7 +3,7 @@
 #Creating a User Account
 Creating a User Account for Questnest allows both caregivers and children the ability to create an account in order to access Questnest. Caregivers will create an account using an email and password, whereas children will be asked to give a 4 digit pin and select their Avatar. After this process, users will continue to access Questnest by logging in with said accounts email and password for caregivers, or 4 digits pins for children
 
-##  1.Creating an account as a Caregiver 
+##  1. Creating an account as a Caregiver 
 
 This process will only need to be completed one time per family unit
 
