@@ -19,6 +19,7 @@ Users can track their current responsibilities directly from their dashboard.
    - Due Date
    - Potential Reward Points (+XP)
 4. Click on a specific task card to open the **Quest Details** page.
+<img width="513" height="669" alt="image3" src="https://github.com/user-attachments/assets/bc659fb5-2822-4c83-96e1-bc2e90bbb5fb" />
 
 # 1. Reviewing Quest Details
 
