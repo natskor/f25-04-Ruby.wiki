@@ -19,6 +19,7 @@ Caregivers play an essential role in maintaining fairness and consistency across
 
 3. The caregiver is shown an IMAGE of what has been submitted by the child.
 <img width="515" height="640" alt="image" src="https://github.com/user-attachments/assets/3016bfe5-d776-4f3e-9622-c8fd081d8b5c" />
+
 4. The caregiver has to analyze the IMAGE and decide whether to approve or reject the chore.
     - At this point the caregiver has two choices and that's to "Approve" or "Reject" the chore.
     - Approve: The caregiver can decide to "approve" the chore and leave a message which will award the child with XP accordingly for the completion.
