@@ -28,7 +28,7 @@ This section explains how to find the user's current level.
 2. **Click** on the **XP progress bar** at the top of the Home page (shown in Figure 1)
 3. The user will be directed to the **XP Progress Page** (shown in Figure 2), where it will display the user's current level and XP progress breakdown.
 
-<img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/4a1210ce-d3ed-4d6d-84d3-48ba790e962e" />
+<img width="333" height="524" alt="image" src="https://github.com/user-attachments/assets/765a4e8f-038c-4171-9acd-6e1ec37e73b0" />
 
 *Figure 2*
 
